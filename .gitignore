@@ -4,3 +4,5 @@
 # macos file
 .DS_Store
 
+# agent rule files
+.agent
